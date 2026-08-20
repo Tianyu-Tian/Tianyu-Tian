@@ -1,16 +1,133 @@
-## Hi there 👋
 
-<!--
-**Tianyu-Tian/Tianyu-Tian** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="right">
 
-Here are some ideas to get you started:
+[**English**](./README.md) · [简体中文](./README.zh-CN.md)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+</div>
+
+<div align="center">
+
+# `Tianyu Tian`
+
+**Macro × Quantitative Research × Asset Allocation**
+
+<sub>Economics → Data → Signal → Portfolio</sub>
+
+</div>
+
+---
+
+<table>
+<tr>
+<td width="28%" valign="top">
+
+<b>EXPLORER</b>
+
+<pre>
+▼ TIANYU-TIAN
+│
+├─ 📄 README.md
+│
+├─ 📂 research
+│  ├─ macro
+│  ├─ quant
+│  ├─ asset_allocation
+│  └─ ml_finance
+│
+├─ 📂 projects
+│  ├─ FinancialEconomicsNotes
+│  └─ CUFE_Undergraduate_Template
+│
+└─ 🐍 profile.py
+</pre>
+
+</td>
+
+<td width="72%" valign="top">
+
+<b>● profile.py</b>
+
+```python
+class TianyuTian:
+    def __init__(self):
+        self.background = "Finance & Economics @ CUFE"
+
+        self.interests = [
+            "Systematic Macro",
+            "Quantitative Investing",
+            "Asset Allocation",
+            "Machine Learning in Finance",
+        ]
+
+        self.stack = [
+            "Python",
+            "C++",
+            "SQL",
+            "R",
+        ]
+
+    def research(self, idea):
+        return (
+            idea
+            >> data
+            >> signal
+            >> backtest
+            >> robustness
+            >> portfolio
+        )
+
+
+tianyu = TianyuTian()
+```
+
+</td>
+</tr>
+</table>
+
+### `TERMINAL`
+
+```console
+Tianyu-Tian@github:~$ whoami
+Tianyu Tian
+
+Tianyu-Tian@github:~$ cat interests.txt
+systematic macro
+quantitative investing
+asset allocation
+machine learning for finance
+
+Tianyu-Tian@github:~$ ./research.sh
+[01/06] forming hypothesis ........ done
+[02/06] collecting data ........... done
+[03/06] constructing signal ....... done
+[04/06] running backtest .......... done
+[05/06] testing robustness ........ done
+[06/06] evaluating portfolio ...... running_
+
+Tianyu-Tian@github:~$ _
+```
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Tianyu--Tian-181717?style=flat-square\&logo=github)](https://github.com/Tianyu-Tian)
+![Python](https://img.shields.io/badge/Python-Research-3776AB?style=flat-square\&logo=python\&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square\&logo=cplusplus\&logoColor=white)
+
+</div>
+
+---
+
+> **Research philosophy**
+>
+> Start with an economic question.
+> Translate it into a measurable signal.
+> Then try to break it.
+
+<!-- Continue with:
+     selected_research.ipynb
+     featured_projects/
+     toolbox.json
+     principles.txt
 -->
+
+
