@@ -36,7 +36,7 @@
 │
 ├─ 📂 projects
 │  ├─ FinancialEconomicsNotes
-│  └─ CUFE_Undergraduate_Template
+│  ├─ CUFE_Undergraduate_Template
 │  └─ macro-quant-career-lab
 │
 └─ 🐍 profile.py
