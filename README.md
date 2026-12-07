@@ -37,6 +37,7 @@
 ├─ 📂 projects
 │  ├─ FinancialEconomicsNotes
 │  ├─ CUFE_Undergraduate_Template
+│  ├─ multifactor-news-risk-agent
 │  └─ macro-quant-career-lab
 │
 └─ 🐍 profile.py
