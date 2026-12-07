@@ -86,6 +86,12 @@ tianyu = TianyuTian()
 </tr>
 </table>
 
+### `FEATURED PROJECT`
+
+[**Multi-Factor Stock Selection and News Risk Control Agent**](https://github.com/Tianyu-Tian/multifactor-news-risk-agent)
+
+Standardizes and equally combines five factor scores (`tension`, `attention`, `tide`, `peak`, and `forest`) to form an equal-weight monthly A-share portfolio. The agent adjusts total equity exposure using news available at decision time and event memory.
+
 ### `TERMINAL`
 
 ```console

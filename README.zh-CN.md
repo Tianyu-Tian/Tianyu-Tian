@@ -38,6 +38,7 @@
 ├─ 📂 projects
 │  ├─ FinancialEconomicsNotes
 │  ├─ CUFE_Undergraduate_Template
+│  ├─ multifactor-news-risk-agent
 │  └─ macro-quant-career-lab
 │
 └─ 🐍 profile.py
@@ -85,6 +86,12 @@ tianyu = TianyuTian()
 </td>
 </tr>
 </table>
+
+### `精选项目`
+
+[**多因子选股与新闻风险控制 Agent**](https://github.com/Tianyu-Tian/multifactor-news-risk-agent)
+
+将 `tension`、`attention`、`tide`、`peak`、`forest` 五项因子值标准化并等权合成，按月构建 A 股等权组合。Agent 根据决策时点已可获得的新闻与事件记忆调整组合总敞口。
 
 ### `终端`
 
